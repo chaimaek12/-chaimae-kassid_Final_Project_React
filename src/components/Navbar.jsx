@@ -1,6 +1,8 @@
 import React from 'react';
 import { TbUserSquareRounded  } from "react-icons/tb";
 import { MdOutlineShoppingBag } from "react-icons/md";
+import { Link } from 'react-router-dom';
+import Usernavbar from './Usernavbar';
 
 function Navbar() {
     return (
@@ -28,7 +30,8 @@ function Navbar() {
 
       
         <div className="flex items-center space-x-4 text-2xl text-gray-700">
-          <TbUserSquareRounded />
+            <Link to="/Usernavbar"> <TbUserSquareRounded /></Link>
+      
           <MdOutlineShoppingBag />
         </div>
 
