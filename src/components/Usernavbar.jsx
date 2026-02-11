@@ -1,4 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import Forgetpassword from './Forgetpassword';
+import Creatacc from './Creatacc';
 
 function Usernavbar() {
     return (
@@ -12,9 +15,9 @@ function Usernavbar() {
         <p className="text-gray-600 mb-8 ">
           By creating an account you will be able to shop faster, be up to date on an order's status, and keep track of the orders you have previously made.
         </p>
-        <button className="bg-black text-white px-6 py-3 ">
+       <Link to="/Creatacc"><button className="bg-black text-white px-6 py-3 ">
           Continue
-        </button>
+        </button></Link> 
       </div>
       
    
@@ -41,7 +44,7 @@ function Usernavbar() {
               placeholder="Password"
             />
           </div>
-          <p className="text-sm text-gray-600 hover:text-red-500 ">Forgot your password?</p>
+           <Link to="/Forgetpassword"><p className="text-sm text-gray-600 hover:text-red-500 ">Forgot your password?</p></Link> 
           <div className="flex items-center space-x-4 mt-4">
             <button
               type="submit"
