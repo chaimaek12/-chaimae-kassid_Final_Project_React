@@ -3,6 +3,8 @@ import Navbar from '../components/Navbar';
 import Topnav from '../components/Topnav';
 import Carousel from '../components/Carousel';
 import Gallerie from '../components/Gallerie';
+import Featured from '../components/Featured';
+import Footer from '../components/Footer';
 function Hero () {
     return (
         <div>
@@ -10,6 +12,8 @@ function Hero () {
             <Navbar/>
             <Carousel/>
             <Gallerie/>
+            <Featured/>
+            <Footer/>
         </div>
     );
 }
