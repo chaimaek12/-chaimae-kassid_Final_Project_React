@@ -21,8 +21,8 @@ import Gallery_02 from '../assets/images/gallery-07.jpg';
 import Gallery_03 from '../assets/images/gallery-09.jpg';
 import Gallery_04 from '../assets/images/gallery-13.jpg';
 import Gallery_05 from '../assets/images/gallery-15.jpg';
-import Item_01 from '../assets/images/item-02.jpg';
-import Item_02 from '../assets/images/item-03.jpg';
+// import Item_01 from '../assets/images/item-02.jpg';
+// import Item_02 from '../assets/images/item-03.jpg';
 import Item_03 from '../assets/images/item-05.jpg';
 import Item_04 from '../assets/images/item-07.jpg';
 import Logo from '../assets/images/logo.png.webp';
@@ -63,8 +63,8 @@ export default {
     Gallery_03,
     Gallery_04,
     Gallery_05,
-    Item_01,
-    Item_02,
+    // Item_01,
+    // Item_02,
     Item_03,
     Item_04,
     Logo,

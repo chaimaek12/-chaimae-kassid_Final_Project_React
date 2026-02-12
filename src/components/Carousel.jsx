@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { Images } from '../constant';
+import { Link } from 'react-router-dom';
+import Shopnow from './Shopnow';
 
 
 function Carousel() {
@@ -22,16 +24,16 @@ function Carousel() {
 
         {/* Container slides */}
         <div
-          className="flex transition-transform duration-500"
-          style={{ transform: `translateX(-${activeSlide * 100}%)` }}
+          className="flex duration-500"
+          // style={{ transform: `translateX(-${activeSlide * 100}%)` }}
         >
           {/* Slide 1 */}
           <div className="flex-shrink-0 w-full rounded-lg overflow-hidden relative">
             <img src={Images.Carosel_01} alt="Slide 1" className="w-full h-150 object-cover relative  " />
-            <div className='absolute  right-150  top-50  text-white  flex flex-col gap-5 '>
+            <div className='absolute right-150 top-50 text-white flex flex-col gap-5 z-50 pointer-events-auto'>
             <h1  className='m-auto   text-2xl  animate-bounce  ' >women collection 2018</h1>
             <h1  className=' text-6xl uppercase animate-bounce font-bold'>new arrivals</h1>
-          <button className=' m-auto items-center animate-bounce bg-white text-black px-5 py-2 rounded-full '>shop now</button>
+        <Link to="/shopnow"><button className=' m-auto items-center animate-bounce bg-white text-black px-5 py-2 rounded-full '>shop now</button></Link>  
             </div>
           </div>
          
@@ -42,7 +44,7 @@ function Carousel() {
              <div className='absolute  right-150  top-50  text-white  flex flex-col gap-5 animate-bounce '>
             <h1  className='m-auto   text-2xl' >women collection 2018</h1>
             <h1  className=' text-6xl uppercase  font-bold'>new arrivals</h1>
-          <button className=' m-auto items-center  bg-white text-black px-5 py-2 rounded-full '>shop now</button>
+ <Link to="/shopnow"><button className=' m-auto items-center animate-bounce bg-white text-black px-5 py-2 rounded-full '>shop now</button></Link>  
             </div>
           </div>
 
@@ -52,7 +54,7 @@ function Carousel() {
              <div className='absolute  right-150  top-50  text-white  flex flex-col gap-5  animate-bounce'>
             <h1  className='m-auto   text-2xl' >women collection 2018</h1>
             <h1  className=' text-6xl uppercase  font-bold'>new arrivals</h1>
-          <button className=' m-auto items-center  bg-white text-black px-5 py-2 rounded-full '>shop now</button>
+ <Link to="/shopnow"><button className=' m-auto items-center animate-bounce bg-white text-black px-5 py-2 rounded-full '>shop now</button></Link>  
             </div>
           </div>
         </div>

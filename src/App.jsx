@@ -5,6 +5,7 @@ import Usernavbar from './components/Usernavbar'
 import Forgetpassword from './components/Forgetpassword'
 import Cancel from './components/Cancel'
 import Creatacc from './components/Creatacc'
+import Shopnow from './components/Shopnow'
 function App() {
   
 
@@ -17,6 +18,10 @@ function App() {
       <Route path="/Cancel" element={<Cancel/>} />
          <Route path="/Hero" element={<Hero/>} />
          <Route path="/Creatacc" element={<Creatacc/>} />
+           {/* <Route path="/Shopnow" element={<Shopnow/>} /> */}
+          <Route path="/shopnow" element={<Shopnow/>} />
+
+
 
 </Routes>
    
