@@ -6,6 +6,7 @@ import Gallerie from '../components/Gallerie';
 import Featured from '../components/Featured';
 import Footer from '../components/Footer';
 import Beauty from '../components/Beauty';
+import Ourblog from '../components/Ourblog';
 function Hero () {
     return (
         <div>
@@ -15,6 +16,7 @@ function Hero () {
             <Gallerie/>
             <Featured/>
              <Beauty/>
+             <Ourblog/>
             <Footer/>
            
         </div>
