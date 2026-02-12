@@ -19,13 +19,13 @@ function Navbar() {
 
         
         <div className=" space-x-8 menu text-gray-700 font-medium">
-          <a href="" className="hover:underline">Home</a>
-          <a href="" className="hover:underline ">Shop</a>
-          <a href="" className="hover:underline ">Sale</a>
-          <a href="" className="hover:underline ">Features</a>
-          <a href="" className="hover:underline ">Blog</a>
-          <a href="" className="hover:underline ">About</a>
-          <a href="" className="hover:underline">Contact</a>
+          <a href="/Hero" className="hover:underline">Home</a>
+          <a href="/Shop" className="hover:underline ">Shop</a>
+          <a href="/Sale" className="hover:underline ">Sale</a>
+          <a href="/Feauturepages" className="hover:underline ">Features</a>
+          <a href="/Blog" className="hover:underline ">Blog</a>
+          <a href="/About" className="hover:underline ">About</a>
+          <a href="/Contact" className="hover:underline">Contact</a>
         </div>
 
       

@@ -49,7 +49,7 @@ export default function ProductCarousel() {
       </button>
 
      
-      <div className="overflow-hidden">
+      <div className="overflow-hidden ">
         <div
           className="flex transition-transform duration-500"
           style={{ transform: `translateX(-${slide * 100}%)` }}
@@ -62,15 +62,16 @@ export default function ProductCarousel() {
                   slideIndex * itemsPerSlide + itemsPerSlide
                 )
                 .map((product, i) => (
-                  <div key={i} className="w-1/4 px-4">
+                  <div key={i} className="w-1/4 px-4 relative">
                     <img
                       src={product.img}
                       alt=""
-                      className="w-full h-[400px] object-cover"
+                      className="w-full h-[400px] object-cover    "
                     />
                     <h3 className="mt-4 text-gray-700 text-sm">
                       {product.title}
                     </h3>
+                    <h1 className=" absolute top-85  left-25 m-auto items-center bg-black text-white px-5 py-2 rounded-full  opacity-0 hover:opacity-100  ">add to cart </h1>
                     <p className="text-gray-500">{product.price}</p>
                   </div>
                 ))}

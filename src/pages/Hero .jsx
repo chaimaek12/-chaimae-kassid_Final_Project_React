@@ -5,6 +5,7 @@ import Carousel from '../components/Carousel';
 import Gallerie from '../components/Gallerie';
 import Featured from '../components/Featured';
 import Footer from '../components/Footer';
+import Beauty from '../components/Beauty';
 function Hero () {
     return (
         <div>
@@ -13,7 +14,9 @@ function Hero () {
             <Carousel/>
             <Gallerie/>
             <Featured/>
+             <Beauty/>
             <Footer/>
+           
         </div>
     );
 }
