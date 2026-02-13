@@ -37,7 +37,7 @@ function Cardproduct() {
        
           <h1
             className="absolute bottom-20 left-1/2 -translate-x-1/2 
-                       bg-black text-white px-5 py-2 rounded-full
+                       bg-black text-red px-5 py-2 rounded-full
                        opacity-0 group-hover:opacity-100 
                        transition-opacity duration-300"
             onClick={handleAddToCart}
