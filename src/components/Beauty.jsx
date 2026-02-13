@@ -1,5 +1,6 @@
 import React from 'react';
 import { Images } from '../constant';
+import { Link } from 'react-router-dom';
 function Beauty() {
     return (
     <div className="bg-gray-100 py-16">
@@ -23,9 +24,9 @@ function Beauty() {
               LOOKBOOK
             </h1>
 
-            <button className="mt-6 border border-white px-6 py-2 text-sm  hover:bg-white hover:text-black transition duration-300">
+          <Link to="/Shop"><button  className="mt-6 border border-white px-6 py-2 text-sm  hover:bg-white hover:text-black transition duration-300">
               VIEW COLLECTION
-            </button>
+            </button></Link>  
           </div>
         </div>
 

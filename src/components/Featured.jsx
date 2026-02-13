@@ -1,8 +1,14 @@
 
-import { useState } from "react";
+
 import { Images } from "../constant";
+import { CartContext } from "../context/Cartcontex";
+
+import React, { useContext, useState } from "react";
+
 
 export default function ProductCarousel() {
+  const { addToCart } = useContext(CartContext);
+   
   const products = [
     { img: Images.Cards_01, title: "Boxy7 T-Shirt", price: "$20.00" },
     { img: Images.Cards_02, title: "Boxy6 T-Shirt", price: "$20.00" },
@@ -25,6 +31,10 @@ export default function ProductCarousel() {
 
   const prev = () => {
     setSlide((prev) => (prev - 1 + totalSlides) % totalSlides);
+  };
+   const handleAddToCart = () => {
+    addToCart();      
+        
   };
 
   return (
@@ -61,7 +71,7 @@ export default function ProductCarousel() {
                     <h3 className="mt-4 text-gray-700 text-sm">
                       {product.title}
                     </h3>
-                    <h1 className=" absolute top-85  left-25 m-auto items-center bg-black text-white px-5 py-2 rounded-full  opacity-0 hover:opacity-100  ">add to cart </h1>
+                    <h1   onClick={handleAddToCart} className=" absolute top-85  left-25 m-auto items-center bg-black text-white px-5 py-2 rounded-full  opacity-0 hover:opacity-100  ">add to cart </h1>
                     <p className="text-gray-500">{product.price}</p>
                   </div>
                 ))}
