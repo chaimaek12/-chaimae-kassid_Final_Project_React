@@ -1,28 +1,4 @@
-// import React from 'react';
-// import { Images } from '../constant';
-// import { motion } from "framer-motion"
 
-// function Shopnow() {
-//     return (
-//         <div className='grid grid-cols-3  w-200  p-10  m-auto '>
-//             <motion.div
-//   initial={{ opacity: 0 }}
-//   animate={{ opacity: 1 }}
-//   transition={{ duration: 1 }}
-// >
-//   <h1>Hello Animation</h1>
-// </motion.div>
-//           <img src={Images.Shop_01} alt=""   className='  object-cover'  />
-//           <img src={Images.Shop_02} alt=""  className='  object-cover' />
-//           <img src={Images.Shop_03} alt=""   className='object-cover' />
-//           <div className='  col-span-3  flex justify-center '>
-//           <img src={Images.Shop_04} alt="" className='w-60' />
-//           </div>
-//         </div>
-//     );
-// }
-
-// export default Shopnow;
 import React from 'react';
 import { Images } from '../constant';
 import { motion } from "framer-motion";

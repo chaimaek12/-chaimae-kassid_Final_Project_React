@@ -43,7 +43,7 @@ function Beauty() {
 
           <p className="text-gray-500 mt-2">¥3,123</p>
 
-          {/* Countdown */}
+         
           <div className="flex gap-4 mt-8">
             {[
               { value: "-2600", label: "days" },

@@ -1,36 +1,4 @@
-// import React from 'react';
-// import { useContext } from 'react';
-// import { Images } from '../constant';
-// function Cardproduct() {
-//    const products = [
-//        { img: Images.Cards_01},
-//        { img: Images.Cards_02},
-//        { img: Images.Cards_03 },
-//        { img: Images.Cards_04 },
-//        { img: Images.Cards_05 },
-//        { img: Images.Cards_06 },
-//        { img: Images.Cards_01 },
-//        { img: Images.Cards_02  },
-//      ];
-//     return (
-//         <div>
-//            <div key={i} className="w-1/4 px-4 relative">
-//                     <img
-//                       src={product.img}
-//                       alt=""
-//                       className="w-full h-[400px] object-cover    "
-//                     />
-//                     <h3 className="mt-4 text-gray-700 text-sm">
-//                       {product.title}
-//                     </h3>
-//                     <h1 className=" absolute top-85  left-25 m-auto items-center bg-black text-white px-5 py-2 rounded-full  opacity-0 hover:opacity-100  ">add to cart </h1>
-//                     <p className="text-gray-500">{product.price}</p>
-//                   </div>
-//         </div>
-//     );
-// }
 
-// export default Cardproduct;
 import React, { useContext, useState } from "react";
 import { Images } from "../constant";
 import Modal from "./Modal";
@@ -52,21 +20,21 @@ function Cardproduct() {
   ];
 
   const handleAddToCart = () => {
-    addToCart();      // badge katzid f navbar
-    setOpen(true);    // modal katban
+    addToCart();      
+    setOpen(true);    
   };
 
   return (
     <div className="flex flex-wrap pl-4">
       {products.map((product, i) => (
-        <div key={i} className="w-1/4 p-4 relative group">
+        <div key={i} className="w-1/4 p-4 relative ">
           <img
             src={product.img}
             alt={product.title}
             className="w-full h-[100px] object-cover"
           />
 
-          {/* Button Add to cart */}
+       
           <h1
             className="absolute bottom-20 left-1/2 -translate-x-1/2 
                        bg-black text-white px-5 py-2 rounded-full
@@ -77,7 +45,7 @@ function Cardproduct() {
             Add to cart
           </h1>
 
-          {/* Modal */}
+        
           <Modal
             isOpen={open}
             onClose={() => setOpen(false)}

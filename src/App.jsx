@@ -35,6 +35,7 @@ function App() {
               <Route path="/Blog" element={<Blog/>} />
                <Route path="/Feauturepages" element={<Feauturepages/>} />
                <Route path="/Sale" element={<Sale/>} />
+                 <Route path="/Shop" element={<Shop/>} />
                
               
 

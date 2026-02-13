@@ -1,14 +1,4 @@
-// import React from 'react';
 
-// function Featured() {
-//     return (
-//         <div>
-//             allooo
-//         </div>
-//     );
-// }
-
-// export default Featured;
 import { useState } from "react";
 import { Images } from "../constant";
 
