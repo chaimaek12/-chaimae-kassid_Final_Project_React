@@ -33,8 +33,11 @@
 // export default Cardproduct;
 import React from 'react';
 import { Images } from '../constant';
+import Modal from './Modal';
+import { useState } from 'react';
 
 function Cardproduct() {
+   const [open, setOpen] = useState(false);
 
   const products = [
     { img: Images.Cards_01, title: "Product 1", price: "$20" },
@@ -62,9 +65,14 @@ function Cardproduct() {
           <h1 className="absolute bottom-20 left-1/2 -translate-x-1/2 
                          bg-black text-white px-5 py-2 rounded-full
                          opacity-0 group-hover:opacity-100 
-                         transition-opacity duration-300">
+                         transition-opacity duration-300"  onClick={() => setOpen(true)}>
             Add to cart
           </h1>
+           <Modal
+        isOpen={open}
+        onClose={() => setOpen(false)}
+        productName="Boxy2 T-Shirt with Roll Sleeve"
+      />
 
           <h3 className="mt-4 text-gray-700 text-sm">
             {product.title}
