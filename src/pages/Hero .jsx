@@ -7,6 +7,7 @@ import Featured from '../components/Featured';
 import Footer from '../components/Footer';
 import Beauty from '../components/Beauty';
 import Ourblog from '../components/Ourblog';
+import Avantfooter from '../components/Avantfooter';
 function Hero () {
     return (
         <div>
@@ -17,6 +18,7 @@ function Hero () {
             <Featured/>
              <Beauty/>
              <Ourblog/>
+             <Avantfooter/>
             <Footer/>
            
         </div>

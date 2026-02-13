@@ -6,9 +6,13 @@ import Footer from '../components/Footer';
 function About() {
     return (
         <div>
+            <>
               <Topnav/>
             <Navbar/>
+
+
             <Footer/>
+            </>
         </div>
     );
 }
