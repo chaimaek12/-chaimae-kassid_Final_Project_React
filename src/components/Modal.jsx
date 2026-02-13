@@ -4,10 +4,10 @@ const Modal = ({ isOpen, onClose, productName }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 flex items-center justify-center bg-black/40 z-50">
+    <div className="fixed inset-0 flex items-center justify-center  z-50">
       <div className="bg-white w-[400px] rounded-xl p-8 text-center shadow-xl">
         
-        {/* Check Icon */}
+     
         <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center rounded-full border-2 border-teal-400">
           <span className="text-3xl text-teal-500">✓</span>
         </div>

@@ -31,13 +31,14 @@
 // }
 
 // export default Cardproduct;
-import React from 'react';
-import { Images } from '../constant';
-import Modal from './Modal';
-import { useState } from 'react';
+import React, { useContext, useState } from "react";
+import { Images } from "../constant";
+import Modal from "./Modal";
+import { CartContext } from "../context/Cartcontex";
 
 function Cardproduct() {
-   const [open, setOpen] = useState(false);
+  const { addToCart } = useContext(CartContext);
+  const [open, setOpen] = useState(false);
 
   const products = [
     { img: Images.Cards_01, title: "Product 1", price: "$20" },
@@ -50,29 +51,38 @@ function Cardproduct() {
     { img: Images.Cards_02, title: "Product 8", price: "$28" },
   ];
 
+  const handleAddToCart = () => {
+    addToCart();      // badge katzid f navbar
+    setOpen(true);    // modal katban
+  };
+
   return (
-    <div className="flex flex-wrap  pl-4">
+    <div className="flex flex-wrap pl-4">
       {products.map((product, i) => (
         <div key={i} className="w-1/4 p-4 relative group">
-          
           <img
             src={product.img}
             alt={product.title}
             className="w-full h-[100px] object-cover"
           />
 
-          
-          <h1 className="absolute bottom-20 left-1/2 -translate-x-1/2 
-                         bg-black text-white px-5 py-2 rounded-full
-                         opacity-0 group-hover:opacity-100 
-                         transition-opacity duration-300"  onClick={() => setOpen(true)}>
+          {/* Button Add to cart */}
+          <h1
+            className="absolute bottom-20 left-1/2 -translate-x-1/2 
+                       bg-black text-white px-5 py-2 rounded-full
+                       opacity-0 group-hover:opacity-100 
+                       transition-opacity duration-300"
+            onClick={handleAddToCart}
+          >
             Add to cart
           </h1>
-           <Modal
-        isOpen={open}
-        onClose={() => setOpen(false)}
-        productName="Boxy2 T-Shirt with Roll Sleeve"
-      />
+
+          {/* Modal */}
+          <Modal
+            isOpen={open}
+            onClose={() => setOpen(false)}
+            productName={product.title}
+          />
 
           <h3 className="mt-4 text-gray-700 text-sm">
             {product.title}
@@ -81,7 +91,6 @@ function Cardproduct() {
           <p className="text-gray-500">
             {product.price}
           </p>
-
         </div>
       ))}
     </div>
@@ -89,3 +98,5 @@ function Cardproduct() {
 }
 
 export default Cardproduct;
+
+

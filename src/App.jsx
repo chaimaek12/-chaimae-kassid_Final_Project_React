@@ -12,13 +12,14 @@ import Sale from "./pages/Sale"
 import About from "./pages/About"
 import Blog from "./pages/Blog"
 import Feauturepages from "./pages/Feauturepages"
-
+import { CartProvider } from './context/Cartcontex'
 
 function App() {
   
 
   return (
     <>
+     <CartProvider>
 <Routes>
   <Route path="/" element={<Hero />} />
   <Route path="/Usernavbar" element={<Usernavbar />} />
@@ -42,6 +43,7 @@ function App() {
 
 
 </Routes>
+</CartProvider> 
    
     </>
   )
